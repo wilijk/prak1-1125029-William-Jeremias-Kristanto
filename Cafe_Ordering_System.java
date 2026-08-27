@@ -54,7 +54,7 @@ class Order{
     }
 }
 
-class Cafe_Ordering_System{
+public class Cafe_Ordering_System{
     public static void main(String[] args) {
 
         Menu menu1 = new Menu("Espresso", 20000, "Beverage");
